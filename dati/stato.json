@@ -1,22 +1,22 @@
 {
   "SPY:trend": {
-    "ultima_barra": "2026-12-02",
+    "ultima_barra": "2026-12-03",
     "peso": 0.0,
     "parametri": {
       "veloce": 10,
       "lenta": 150
     },
-    "giri_da_calibrazione": 32,
+    "giri_da_calibrazione": 33,
     "picco": 1.0
   },
   "QQQ:trend": {
-    "ultima_barra": "2026-12-02",
+    "ultima_barra": "2026-12-03",
     "peso": 0.0,
     "parametri": {
       "veloce": 20,
       "lenta": 100
     },
-    "giri_da_calibrazione": 32,
+    "giri_da_calibrazione": 33,
     "picco": 1.0
   }
 }
