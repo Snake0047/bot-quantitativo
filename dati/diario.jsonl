@@ -78,3 +78,5 @@
 {"quando": "2026-12-12T11:59:47.219459+00:00", "simbolo": "QQQ", "data": "2026-12-11", "prezzo": 640.5700073242188, "peso": 0.0, "peso_prima": 0.0, "parametri": {"veloce": 20, "lenta": 100}, "strategia": "trend", "motivo": "FERMO"}
 {"quando": "2026-12-15T16:15:13.169932+00:00", "simbolo": "SPY", "data": "2026-12-15", "prezzo": 695.1099853515625, "peso": 0.0, "peso_prima": 0.0, "parametri": {"veloce": 10, "lenta": 150}, "strategia": "trend", "motivo": "FERMO"}
 {"quando": "2026-12-15T16:15:13.541358+00:00", "simbolo": "QQQ", "data": "2026-12-15", "prezzo": 633.9500122070312, "peso": 0.0, "peso_prima": 0.0, "parametri": {"veloce": 20, "lenta": 100}, "strategia": "trend", "motivo": "FERMO"}
+{"quando": "2026-12-16T09:58:17.762503+00:00", "simbolo": "SPY", "data": "2026-12-14", "prezzo": 697.4299926757812, "peso": 0.0, "peso_prima": 0.0, "parametri": {"veloce": 10, "lenta": 150}, "strategia": "trend", "motivo": "FERMO"}
+{"quando": "2026-12-16T09:58:18.214643+00:00", "simbolo": "QQQ", "data": "2026-12-14", "prezzo": 631.7999877929688, "peso": 0.0, "peso_prima": 0.0, "parametri": {"veloce": 20, "lenta": 100}, "strategia": "trend", "motivo": "FERMO"}
